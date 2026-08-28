@@ -1,0 +1,371 @@
+\begin{thebibliography}{36}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\href}[2]{#2}
+\providecommand{\path}[1]{#1}
+\providecommand{\DOIprefix}{doi:}
+\providecommand{\ArXivprefix}{arXiv:}
+\providecommand{\URLprefix}{URL: }
+\providecommand{\Pubmedprefix}{pmid:}
+\providecommand{\doi}[1]{\href{http://dx.doi.org/#1}{\path{#1}}}
+\providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Inproceedings
+\bibitem[{Acher et~al.(2024)Acher, Combemale, Randrianaina and
+  J{\'e}z{\'e}quel}]{acher2024variability}
+\bibinfo{author}{Acher, M.}, \bibinfo{author}{Combemale, B.},
+  \bibinfo{author}{Randrianaina, G.A.}, \bibinfo{author}{J{\'e}z{\'e}quel,
+  J.M.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Embracing deep variability for reproducibility and
+  replicability}, in: \bibinfo{booktitle}{Proceedings of the 2nd ACM Conference
+  on Reproducibility and Replicability}.
+\newblock \DOIprefix\doi{10.1145/3641525.3663621}.
+%Type = Misc
+\bibitem[{{Association for Computing Machinery}()}]{acm2020badging}
+\bibinfo{author}{{Association for Computing Machinery}}, .
+\newblock \bibinfo{title}{Artifact review and badging}.
+\newblock \bibinfo{howpublished}{ACM Publications Policy, Version 1.1}.
+\newblock \URLprefix
+  \url{https://www.acm.org/publications/policies/artifact-review-and-badging-current}.
+  \bibinfo{note}{accessed 2026-08-15}.
+%Type = Article
+\bibitem[{Boettiger(2015)}]{boettiger2015docker}
+\bibinfo{author}{Boettiger, C.}, \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{An introduction to docker for reproducible research}.
+\newblock \bibinfo{journal}{ACM SIGOPS Operating Systems Review}
+  \bibinfo{volume}{49}, \bibinfo{pages}{71--79}.
+\newblock \DOIprefix\doi{10.1145/2723872.2723882}.
+%Type = Article
+\bibitem[{Chan and Schoch(2023)}]{chan2023rang}
+\bibinfo{author}{Chan, C.h.}, \bibinfo{author}{Schoch, D.},
+  \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{rang: Reconstructing reproducible r computational
+  environments}.
+\newblock \bibinfo{journal}{PLOS ONE} \bibinfo{volume}{18},
+  \bibinfo{pages}{e0286761}.
+\newblock \DOIprefix\doi{10.1371/journal.pone.0286761}.
+%Type = Article
+\bibitem[{Chauhan et~al.(2022)Chauhan, Jain, Ranu, Bedathur and
+  Bagchi}]{chauhan2022rqube}
+\bibinfo{author}{Chauhan, K.}, \bibinfo{author}{Jain, K.},
+  \bibinfo{author}{Ranu, S.}, \bibinfo{author}{Bedathur, S.},
+  \bibinfo{author}{Bagchi, A.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Answering regular path queries through exemplars}.
+\newblock \bibinfo{journal}{Proceedings of the VLDB Endowment}
+  \bibinfo{volume}{15}, \bibinfo{pages}{299--311}.
+\newblock \DOIprefix\doi{10.14778/3489496.3489510}.
+%Type = Inproceedings
+\bibitem[{Chen et~al.(2022)}]{chen2022adsketch}
+\bibinfo{author}{Chen, Z.}, et~al., \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Adaptive performance anomaly detection for online
+  service systems via pattern sketching}, in: \bibinfo{booktitle}{Proceedings
+  of the 44th International Conference on Software Engineering}.
+\newblock \DOIprefix\doi{10.1145/3510003.3510085}.
+%Type = Inproceedings
+\bibitem[{Costa et~al.(2025)Costa, Barbosa and Cunha}]{costa2025comprep}
+\bibinfo{author}{Costa, L.}, \bibinfo{author}{Barbosa, S.M.},
+  \bibinfo{author}{Cunha, J.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Comprep: A dataset for computational
+  reproducibility}, in: \bibinfo{booktitle}{Proceedings of the 3rd ACM
+  Conference on Reproducibility and Replicability}, pp.
+  \bibinfo{pages}{168--178}.
+\newblock \DOIprefix\doi{10.1145/3736731.3746160}.
+%Type = Misc
+\bibitem[{{cure-lab}()}]{ltsflinearrepo}
+\bibinfo{author}{{cure-lab}}, .
+\newblock \bibinfo{title}{{LTSF-Linear}: Official implementation of are
+  transformers effective for time series forecasting?}
+\newblock \bibinfo{howpublished}{GitHub repository}.
+\newblock \URLprefix \url{https://github.com/cure-lab/LTSF-Linear}.
+  \bibinfo{note}{accessed 2026-08-15}.
+%Type = Inproceedings
+\bibitem[{Ding et~al.(2016)Ding, Zhang and Hu}]{ding2016metamorphic}
+\bibinfo{author}{Ding, J.}, \bibinfo{author}{Zhang, D.}, \bibinfo{author}{Hu,
+  X.}, \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{An application of metamorphic testing for testing
+  scientific software}, in: \bibinfo{booktitle}{Proceedings of the 1st
+  International Workshop on Metamorphic Testing}.
+\newblock \DOIprefix\doi{10.1145/2896971.2896981}.
+%Type = Inproceedings
+\bibitem[{Ding et~al.(2023)Ding, Yu, Zheng, Liu, Wang and
+  Pekhimenko}]{ding2023hidet}
+\bibinfo{author}{Ding, Y.}, \bibinfo{author}{Yu, C.H.}, \bibinfo{author}{Zheng,
+  B.}, \bibinfo{author}{Liu, Y.}, \bibinfo{author}{Wang, Y.},
+  \bibinfo{author}{Pekhimenko, G.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Hidet: Task-mapping programming paradigm for deep
+  learning tensor programs}, in: \bibinfo{booktitle}{Proceedings of the 28th
+  ACM International Conference on Architectural Support for Programming
+  Languages and Operating Systems}.
+\newblock \DOIprefix\doi{10.1145/3575693.3575702}.
+%Type = Inproceedings
+\bibitem[{Donat-Bouillud et~al.(2025)Donat-Bouillud, K{\v{r}}ikava, Krynski and
+  Vitek}]{donatbouillud2025r4r}
+\bibinfo{author}{Donat-Bouillud, P.}, \bibinfo{author}{K{\v{r}}ikava, F.},
+  \bibinfo{author}{Krynski, S.}, \bibinfo{author}{Vitek, J.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{R4R}: Reproducibility for {R}}, in:
+  \bibinfo{booktitle}{Proceedings of the 3rd ACM Conference on Reproducibility
+  and Replicability}, pp. \bibinfo{pages}{132--142}.
+\newblock \DOIprefix\doi{10.1145/3736731.3746156}.
+%Type = Article
+\bibitem[{Eisty et~al.(2025)Eisty, Kanewala and Carver}]{eisty2025testing}
+\bibinfo{author}{Eisty, N.U.}, \bibinfo{author}{Kanewala, U.},
+  \bibinfo{author}{Carver, J.C.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Testing research software: An in-depth survey of
+  practices, methods, and tools}.
+\newblock \bibinfo{journal}{Empirical Software Engineering}
+  \bibinfo{volume}{30}, \bibinfo{pages}{81}.
+\newblock \DOIprefix\doi{10.1007/s10664-025-10620-6}.
+%Type = Inproceedings
+\bibitem[{Griebler et~al.(2018)Griebler, Loff, Mencagli, Danelutto and
+  Fernandes}]{griebler2018npbcpp}
+\bibinfo{author}{Griebler, D.}, \bibinfo{author}{Loff, J.},
+  \bibinfo{author}{Mencagli, G.}, \bibinfo{author}{Danelutto, M.},
+  \bibinfo{author}{Fernandes, L.G.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Efficient nas benchmark kernels with c++ parallel
+  programming}, in: \bibinfo{booktitle}{2018 26th Euromicro International
+  Conference on Parallel, Distributed and Network-based Processing}, pp.
+  \bibinfo{pages}{733--740}.
+\newblock \DOIprefix\doi{10.1109/PDP2018.2018.00120}.
+%Type = Inproceedings
+\bibitem[{Guilloteau et~al.(2024)Guilloteau, Ciorba, Poquet, Goepp and
+  Richard}]{guilloteau2024longevity}
+\bibinfo{author}{Guilloteau, Q.}, \bibinfo{author}{Ciorba, F.M.},
+  \bibinfo{author}{Poquet, M.}, \bibinfo{author}{Goepp, D.},
+  \bibinfo{author}{Richard, O.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Longevity of artifacts in leading parallel and
+  distributed systems conferences: A review of the state of the practice in
+  2023}, in: \bibinfo{booktitle}{Proceedings of the 2nd ACM Conference on
+  Reproducibility and Replicability}.
+\newblock \DOIprefix\doi{10.1145/3641525.3663631}.
+%Type = Misc
+\bibitem[{Gundersen et~al.(2022)Gundersen, Coakley, Kirkpatrick and
+  Gil}]{gundersen2022sources}
+\bibinfo{author}{Gundersen, O.E.}, \bibinfo{author}{Coakley, K.},
+  \bibinfo{author}{Kirkpatrick, C.}, \bibinfo{author}{Gil, Y.},
+  \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Sources of irreproducibility in machine learning: A
+  review}.
+\newblock \URLprefix \url{https://arxiv.org/abs/2204.07610},
+  \href{http://arxiv.org/abs/2204.07610}{\tt arXiv:2204.07610}.
+%Type = Article
+\bibitem[{Haslbeck and Waldorp(2015)}]{haslbeck2015mgm}
+\bibinfo{author}{Haslbeck, J.M.B.}, \bibinfo{author}{Waldorp, L.J.},
+  \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{mgm: Estimating time-varying mixed graphical models
+  in high-dimensional data} \URLprefix \url{https://arxiv.org/abs/1510.06871},
+  \href{http://arxiv.org/abs/1510.06871}{\tt arXiv:1510.06871}.
+%Type = Article
+\bibitem[{Hassan et~al.(2025)Hassan, Treude, Norrish, Williams and
+  Potanin}]{hassan2025debt}
+\bibinfo{author}{Hassan, Z.}, \bibinfo{author}{Treude, C.},
+  \bibinfo{author}{Norrish, M.}, \bibinfo{author}{Williams, G.J.},
+  \bibinfo{author}{Potanin, A.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Characterising reproducibility debt in scientific
+  software: A systematic literature review}.
+\newblock \bibinfo{journal}{Journal of Systems and Software}
+  \bibinfo{volume}{222}, \bibinfo{pages}{112327}.
+\newblock \DOIprefix\doi{10.1016/j.jss.2024.112327}.
+%Type = Article
+\bibitem[{Heumüller et~al.(2020)Heumüller, Nielebock, Krüger and
+  Ortmeier}]{heumueller2020artifacts}
+\bibinfo{author}{Heumüller, R.}, \bibinfo{author}{Nielebock, S.},
+  \bibinfo{author}{Krüger, J.}, \bibinfo{author}{Ortmeier, F.},
+  \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Publish or perish, but do not forget your software
+  artifacts}.
+\newblock \bibinfo{journal}{Empirical Software Engineering}
+  \bibinfo{volume}{25}, \bibinfo{pages}{4585--4616}.
+\newblock \DOIprefix\doi{10.1007/s10664-020-09851-6}.
+%Type = Article
+\bibitem[{Holter et~al.(2025)Holter, Saan, Lam and
+  Vojdani}]{holter2025datarace}
+\bibinfo{author}{Holter, K.}, \bibinfo{author}{Saan, S.}, \bibinfo{author}{Lam,
+  P.}, \bibinfo{author}{Vojdani, V.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Sound static data race verification for c: Is the
+  race lost?}
+\newblock \bibinfo{journal}{ACM Transactions on Programming Languages and
+  Systems} \bibinfo{volume}{47}.
+\newblock \DOIprefix\doi{10.1145/3732933}.
+%Type = Article
+\bibitem[{Kanewala and Bieman(2014)}]{kanewala2014testing}
+\bibinfo{author}{Kanewala, U.}, \bibinfo{author}{Bieman, J.M.},
+  \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Testing scientific software: A systematic literature
+  review}.
+\newblock \bibinfo{journal}{Information and Software Technology}
+  \bibinfo{volume}{56}, \bibinfo{pages}{1219--1232}.
+\newblock \DOIprefix\doi{10.1016/j.infsof.2014.05.006}.
+%Type = Inproceedings
+\bibitem[{Lee et~al.(2011)Lee, Karovska, Galle and Bonaventura}]{lee2011ciao}
+\bibinfo{author}{Lee, N.P.}, \bibinfo{author}{Karovska, M.},
+  \bibinfo{author}{Galle, E.C.}, \bibinfo{author}{Bonaventura, N.R.},
+  \bibinfo{year}{2011}.
+\newblock \bibinfo{title}{Chandra x-ray center science data systems regression
+  testing of ciao}, in: \bibinfo{booktitle}{Astronomical Data Analysis Software
+  and Systems XX}, p. \bibinfo{pages}{135}.
+\newblock \URLprefix
+  \url{https://www.aspbooks.org/a/volumes/article_details/?paper_id=32872}.
+%Type = Article
+\bibitem[{Liu et~al.(2024a)Liu, Huang, He, Xie, Zhang, Jing, Chen and
+  Ma}]{liu2024artifacttrends}
+\bibinfo{author}{Liu, M.}, \bibinfo{author}{Huang, X.}, \bibinfo{author}{He,
+  W.}, \bibinfo{author}{Xie, Y.}, \bibinfo{author}{Zhang, J.M.},
+  \bibinfo{author}{Jing, X.}, \bibinfo{author}{Chen, Z.}, \bibinfo{author}{Ma,
+  Y.}, \bibinfo{year}{2024}a.
+\newblock \bibinfo{title}{Research artifacts in software engineering
+  publications: Status and trends}.
+\newblock \bibinfo{journal}{Journal of Systems and Software}
+  \bibinfo{volume}{212}, \bibinfo{pages}{112032}.
+\newblock \DOIprefix\doi{10.1016/j.jss.2024.112032}.
+%Type = Inproceedings
+\bibitem[{Liu et~al.(2024b)Liu, Wang, Shi, Zheng, Chen, Song, Dong, Obeysekera,
+  Shirani and Luo}]{liu2024timexpp}
+\bibinfo{author}{Liu, Z.}, \bibinfo{author}{Wang, T.}, \bibinfo{author}{Shi,
+  J.}, \bibinfo{author}{Zheng, X.}, \bibinfo{author}{Chen, Z.},
+  \bibinfo{author}{Song, L.}, \bibinfo{author}{Dong, W.},
+  \bibinfo{author}{Obeysekera, J.}, \bibinfo{author}{Shirani, F.},
+  \bibinfo{author}{Luo, D.}, \bibinfo{year}{2024}b.
+\newblock \bibinfo{title}{Timex++: Learning time-series explanations with
+  information bottleneck}, in: \bibinfo{booktitle}{Proceedings of the 41st
+  International Conference on Machine Learning}, pp.
+  \bibinfo{pages}{32062--32082}.
+\newblock \URLprefix \url{https://proceedings.mlr.press/v235/liu24bl.html}.
+%Type = Inproceedings
+\bibitem[{Muttakin et~al.(2026)Muttakin, Mondal and
+  Roy}]{muttakin2026openscience}
+\bibinfo{author}{Muttakin, A.}, \bibinfo{author}{Mondal, S.},
+  \bibinfo{author}{Roy, C.K.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{The state of open science in software engineering
+  research: A case study of {ICSE} artifacts}, in:
+  \bibinfo{booktitle}{Proceedings of the 48th IEEE/ACM International Conference
+  on Software Engineering}.
+\newblock \bibinfo{note}{ArXiv:2601.02066}.
+%Type = Book
+\bibitem[{{National Academies of Sciences, Engineering, and
+  Medicine}(2019)}]{nasem2019reproducibility}
+\bibinfo{author}{{National Academies of Sciences, Engineering, and Medicine}},
+  \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Reproducibility and Replicability in Science}.
+\newblock \bibinfo{publisher}{The National Academies Press},
+  \bibinfo{address}{Washington, DC}.
+\newblock \DOIprefix\doi{10.17226/25303}.
+%Type = Article
+\bibitem[{Nong et~al.(2023)Nong, Sharma, Hamou-Lhadj, Luo and
+  Cai}]{nong2023openscience}
+\bibinfo{author}{Nong, Y.}, \bibinfo{author}{Sharma, R.},
+  \bibinfo{author}{Hamou-Lhadj, A.}, \bibinfo{author}{Luo, X.},
+  \bibinfo{author}{Cai, H.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Open science in software engineering: A study on deep
+  learning-based vulnerability detection}.
+\newblock \bibinfo{journal}{IEEE Transactions on Software Engineering}
+  \bibinfo{volume}{49}, \bibinfo{pages}{1983--2005}.
+\newblock \DOIprefix\doi{10.1109/TSE.2022.3207149}.
+%Type = Inproceedings
+\bibitem[{Pearce et~al.(2024)}]{pearce2024rajaperf}
+\bibinfo{author}{Pearce, O.}, et~al., \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Raja performance suite: Performance portability
+  analysis with caliper and thicket}, in: \bibinfo{booktitle}{2024 IEEE/ACM
+  International Workshop on Performance, Portability and Productivity in HPC}.
+\newblock \DOIprefix\doi{10.1109/SCW63240.2024.00162}.
+%Type = Article
+\bibitem[{Runeson and H{\"o}st(2009)}]{runeson2009guidelines}
+\bibinfo{author}{Runeson, P.}, \bibinfo{author}{H{\"o}st, M.},
+  \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Guidelines for conducting and reporting case study
+  research in software engineering}.
+\newblock \bibinfo{journal}{Empirical Software Engineering}
+  \bibinfo{volume}{14}, \bibinfo{pages}{131--164}.
+\newblock \DOIprefix\doi{10.1007/s10664-008-9102-8}.
+%Type = Article
+\bibitem[{Samuel and Mietchen(2024)}]{samuel2024jupyter}
+\bibinfo{author}{Samuel, S.}, \bibinfo{author}{Mietchen, D.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Computational reproducibility of jupyter notebooks
+  from biomedical publications}.
+\newblock \bibinfo{journal}{GigaScience} \bibinfo{volume}{13}.
+\newblock \DOIprefix\doi{10.1093/gigascience/giad113}.
+%Type = Misc
+\bibitem[{Samuel et~al.(2026)Samuel, Mietchen, Kim, Ahmed and
+  Gaedke}]{samuel2026reproscore}
+\bibinfo{author}{Samuel, S.}, \bibinfo{author}{Mietchen, D.},
+  \bibinfo{author}{Kim, J.}, \bibinfo{author}{Ahmed, W.},
+  \bibinfo{author}{Gaedke, M.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{Reproscore: Separating readiness from outcome in
+  research software reproducibility assessment}.
+\newblock \URLprefix \url{https://arxiv.org/abs/2605.13275},
+  \href{http://arxiv.org/abs/2605.13275}{\tt arXiv:2605.13275}.
+  \bibinfo{note}{preprint, submitted 13 May 2026}.
+%Type = Article
+\bibitem[{Sandve et~al.(2013)Sandve, Nekrutenko, Taylor and
+  Hovig}]{sandve2013ten}
+\bibinfo{author}{Sandve, G.K.}, \bibinfo{author}{Nekrutenko, A.},
+  \bibinfo{author}{Taylor, J.}, \bibinfo{author}{Hovig, E.},
+  \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{Ten simple rules for reproducible computational
+  research}.
+\newblock \bibinfo{journal}{PLoS Computational Biology} \bibinfo{volume}{9},
+  \bibinfo{pages}{e1003285}.
+\newblock \DOIprefix\doi{10.1371/journal.pcbi.1003285}.
+%Type = Article
+\bibitem[{Selzer et~al.(2024)Selzer, Rueden, Hiner, Evans, Kolb, Wiedenmann,
+  Birkhold, Buchholz, Helfrich, Northan, Walter, Schindelin, Pietzsch,
+  Saalfeld, Berthold and Eliceiri}]{selzer2024scijavaops}
+\bibinfo{author}{Selzer, G.J.}, \bibinfo{author}{Rueden, C.T.},
+  \bibinfo{author}{Hiner, M.C.}, \bibinfo{author}{Evans, E.L.},
+  \bibinfo{author}{Kolb, D.}, \bibinfo{author}{Wiedenmann, M.},
+  \bibinfo{author}{Birkhold, C.}, \bibinfo{author}{Buchholz, T.O.},
+  \bibinfo{author}{Helfrich, S.}, \bibinfo{author}{Northan, B.},
+  \bibinfo{author}{Walter, A.}, \bibinfo{author}{Schindelin, J.},
+  \bibinfo{author}{Pietzsch, T.}, \bibinfo{author}{Saalfeld, S.},
+  \bibinfo{author}{Berthold, M.R.}, \bibinfo{author}{Eliceiri, K.W.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Scijava ops: An improved algorithms framework for
+  fiji and beyond}.
+\newblock \bibinfo{journal}{Frontiers in Bioinformatics} \bibinfo{volume}{4},
+  \bibinfo{pages}{1435733}.
+\newblock \DOIprefix\doi{10.3389/fbinf.2024.1435733}.
+%Type = Inproceedings
+\bibitem[{Sirvent et~al.(2025)Sirvent, Carratal{\'a}-S{\'a}ez, Gueroudji,
+  Islam, Pouchard and Taufer}]{sirvent2025hpc}
+\bibinfo{author}{Sirvent, R.}, \bibinfo{author}{Carratal{\'a}-S{\'a}ez, R.},
+  \bibinfo{author}{Gueroudji, A.}, \bibinfo{author}{Islam, T.},
+  \bibinfo{author}{Pouchard, L.}, \bibinfo{author}{Taufer, M.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Reproducibility for {HPC} and distributed
+  environments: Committees, nondeterminism, performance and workflows}, in:
+  \bibinfo{booktitle}{Proceedings of the 3rd ACM Conference on Reproducibility
+  and Replicability}.
+\newblock \DOIprefix\doi{10.1145/3736731.3746141}.
+%Type = Article
+\bibitem[{Trisovic et~al.(2022)Trisovic, Lau, Pasquier and
+  Crosas}]{trisovic2022largescale}
+\bibinfo{author}{Trisovic, A.}, \bibinfo{author}{Lau, M.K.},
+  \bibinfo{author}{Pasquier, T.}, \bibinfo{author}{Crosas, M.},
+  \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{A large-scale study on research code quality and
+  execution}.
+\newblock \bibinfo{journal}{Scientific Data} \bibinfo{volume}{9},
+  \bibinfo{pages}{60}.
+\newblock \DOIprefix\doi{10.1038/s41597-022-01143-6}.
+%Type = Article
+\bibitem[{Wilkinson et~al.(2016)Wilkinson, Dumontier, Aalbersberg
+  et~al.}]{wilkinson2016fair}
+\bibinfo{author}{Wilkinson, M.D.}, \bibinfo{author}{Dumontier, M.},
+  \bibinfo{author}{Aalbersberg, I.J.}, et~al., \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{The fair guiding principles for scientific data
+  management and stewardship}.
+\newblock \bibinfo{journal}{Scientific Data} \bibinfo{volume}{3},
+  \bibinfo{pages}{160018}.
+\newblock \DOIprefix\doi{10.1038/sdata.2016.18}.
+%Type = Inproceedings
+\bibitem[{Zeng et~al.(2023)Zeng, Chen, Zhang and Xu}]{zeng2023dlinear}
+\bibinfo{author}{Zeng, A.}, \bibinfo{author}{Chen, M.}, \bibinfo{author}{Zhang,
+  L.}, \bibinfo{author}{Xu, Q.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Are transformers effective for time series
+  forecasting?}, in: \bibinfo{booktitle}{Proceedings of the AAAI Conference on
+  Artificial Intelligence}, pp. \bibinfo{pages}{11121--11128}.
+\newblock \DOIprefix\doi{10.1609/aaai.v37i9.26317}.
+
+\end{thebibliography}

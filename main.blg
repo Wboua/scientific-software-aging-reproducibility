@@ -1,0 +1,59 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 17 items.
+The style file: cas-model2-names.bst
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Database file #1: references.bib
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Warning--empty pages in acher2024variability
+Warning--empty pages in chen2022adsketch
+Warning--empty pages in ding2016metamorphic
+Warning--empty pages in ding2023hidet
+Warning--empty pages in guilloteau2024longevity
+Warning--empty journal in haslbeck2015mgm
+Warning--empty pages in muttakin2026openscience
+Warning--empty pages in pearce2024rajaperf
+Warning--empty pages in sirvent2025hpc
+You've used 40 entries,
+            2990 wiz_defined-function locations,
+            986 strings with 15762 characters,
+and the built_in function-call counts, 29417 in all, are:
+= -- 2237
+> -- 1360
+< -- 19
++ -- 531
+- -- 480
+* -- 3348
+:= -- 4292
+add.period$ -- 142
+call.type$ -- 40
+change.case$ -- 360
+chr.to.int$ -- 39
+cite$ -- 49
+duplicate$ -- 2121
+empty$ -- 1978
+format.name$ -- 608
+if$ -- 5460
+int.to.chr$ -- 2
+int.to.str$ -- 1
+missing$ -- 420
+newline$ -- 237
+num.names$ -- 160
+pop$ -- 747
+preamble$ -- 1
+purify$ -- 317
+quote$ -- 0
+skip$ -- 678
+stack$ -- 0
+substring$ -- 1033
+swap$ -- 1598
+text.length$ -- 6
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 357
+warning$ -- 9
+while$ -- 162
+width$ -- 0
+write$ -- 625
+(There were 9 warnings)
