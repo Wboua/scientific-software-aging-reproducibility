@@ -1,11 +1,10 @@
 # PS007 — Data-Race verification artifact
 
-## Current status
-TRACE-INCOMPLETE
+## Final classification
+`A/I=PASS`, `B/E/N/P=N/A`, `H=UNSAT`, `RL0`; evidence status `VERIFIED`.
 
-## Known context
-VM/infrastructure evidence must distinguish availability, importability and executability.
+## Evidence boundary
+The artifact and its VM-based installation material are retained, but the required virtualization/infrastructure condition was not satisfied for execution. Downstream dimensions are therefore not applicable rather than failed. This case contributes to the infrastructure-constraint mechanism.
 
-## Recovery rule
-Search historical files first. Do not rerun until explicitly approved.
-Copy recovered raw files unchanged.
+## Preservation rule
+Maintain the distinction between artifact availability, VM importability, and executable eligibility. Any later infrastructure-qualified execution would be new evidence.

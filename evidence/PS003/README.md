@@ -1,11 +1,10 @@
 # PS003 — SciJava Ops
 
-## Current status
-TRACE-INCOMPLETE
+## Final classification
+`A/I/B/E=PASS`, `N=UNKNOWN`, `P=PARTIAL`, `H=SAT`, `RL0`; evidence status `VERIFIED`.
 
-## Known context
-Multi-JDK JMH study was performed; raw JMH outputs must be recovered before quantitative publication.
+## Evidence boundary
+All retained JMH runs across JDK 17, 21, and 25 support execution and an interpretable configuration-sensitivity analysis. Scientific-result fidelity is not assigned because the benchmark does not retain an applicable scientific-output oracle. Performance fidelity remains partial because the evidence supports configuration-level sensitivity but not full historical equivalence.
 
-## Recovery rule
-Search historical files first. Do not rerun until explicitly approved.
-Copy recovered raw files unchanged.
+## Preservation rule
+The retained outputs, protocol, and validated summary define the archived analysis. Fresh recalculation may diagnose the package but must not replace the provenance of the validated observations.

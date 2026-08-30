@@ -1,32 +1,51 @@
 # Scientific Software Aging — Replication Package
 
-This repository contains the data, evidence records, analysis scripts, generated tables/figures, and manuscript sources supporting the study:
+This repository is the archived replication package for the study **What Breaks When Scientific Software Ages? An Empirical Study of Long-Term Reproducibility, Repairability, and Fidelity** by Walid Bouarifi, Mouad Bana, and Soufiane Khiri.
 
-**What Breaks When Scientific Software Ages? An Empirical Study of Long-Term Reproducibility, Repairability, and Fidelity**
+It contains the structured data, retained evidence, intervention records, analysis scripts, and generated results needed to audit and reproduce the study's evidence-based cross-case analysis. The article manuscript is maintained separately and is not part of the replication package.
 
-Authors: Walid BOUARIFI, Mouad BANA, Soufiane KHIRI.
+## Study scope
 
-## Scope
+The study is an evidence-aware multiple-case investigation of ten published scientific-software artifacts, identified neutrally as PS001–PS010. The purposive maximum-variation corpus spans heterogeneous ecosystems, workloads, preservation mechanisms, expected outputs, and aging pressures. It supports analytical comparison and diagnostic depth; it is not a random sample, and corpus percentages are not population prevalence estimates.
 
-The study revisits ten published scientific-software artifacts (PS001–PS010) across Python/PyTorch, Java/JMH, C/C++, CUDA/HPC, VM-based workflows, and R. Cases are evaluated using a layered capability model covering availability (A), installability (I), buildability (B), executability (E), scientific-result fidelity (N), and performance fidelity (P). Hardware/infrastructure eligibility (H), bounded repair depth (RL0–RL4), recovery status, failure mechanisms, and claim-level provenance are recorded separately.
+The **Layered Reproducibility Capability Model (LRCM)** evaluates six distinct capabilities:
 
-The corpus is a purposive maximum-variation multiple-case corpus. Reported percentages describe this corpus only; they are not population prevalence estimates.
+- artifact availability (`A`);
+- installability (`I`);
+- buildability (`B`);
+- executability (`E`);
+- scientific-result or numerical fidelity (`N`); and
+- performance fidelity (`P`).
+
+External hardware or infrastructure eligibility (`H`), repair depth (`RL0`–`RL4`), initial outcome, recovery status, non-exclusive failure or drift mechanisms, and claim-level provenance are tracked separately. This prevents successful execution from being treated as proof of scientific fidelity and scientific correctness from being treated as proof of performance comparability.
+
+The study required approximately 180 person-hours across artifact recovery, environment reconstruction, execution, intervention logging, evidence normalization, and cross-case analysis. This is a retrospective campaign-level characterization, not a uniformly instrumented per-case outcome.
+
+## Main empirical profile
+
+All ten retained artifacts satisfy `A=PASS` by construction of the closed corpus. Among dimension-eligible cases, the final post-reconstruction profile is:
+
+- installability: 7/8 `PASS`, 1/8 `PARTIAL`;
+- buildability: 6/6 `PASS`;
+- executability: 4/7 `PASS`, 3/7 `PARTIAL`;
+- scientific-result fidelity: 2/4 `PASS`, 2/4 `PARTIAL`; and
+- performance fidelity: 0/2 `PASS`, 2/2 `PARTIAL`.
+
+These counts use dimension-specific denominators. `N/A` and `UNKNOWN` remain visible and are not treated as failures or included in the relevant denominator. The matrix reports the strongest supported state after the documented reconstruction protocol; initial failures and bounded recovery are represented separately.
 
 ## Repository layout
 
 ```text
-analysis/scripts/        Reproducible normalization, analysis, and figure scripts
-analysis/                Case annotations, publication metadata, and analysis scripts
-data/                    Literature matrix and supporting metadata
-docs/                    Study protocol, metrics, taxonomies, and provenance policy
-evidence/PS001-PS010/    Case-level metadata, logs, outputs, interventions, and hashes
-results/figures/         Generated analysis figures
-supplementary/           Claim-to-evidence traceability table
-manuscript/              LaTeX source, bibliography, figures, and compiled manuscript
-scripts/                 Repository and evidence-integrity utilities
+analysis/                Case annotations and analysis inputs
+analysis/scripts/        Normalization, analysis, robustness, and figure scripts
+data/                    Literature matrix and supporting study data
+evidence/                Case metadata, claims, logs, outputs, interventions, and hashes
+results/                 Normalized data, tables, and generated figures
+scripts/                 Repository-validation and evidence-integrity utilities
+supplementary/           Claim-to-evidence traceability material
 ```
 
-Third-party project source trees are not redistributed here. Exact project identities, paper references, repositories, commits where retained, and case-specific reconstruction details are recorded in the evidence metadata and source registry.
+The package does not redistribute complete upstream source repositories. Case identities, retained repository states, execution environments, reconstruction boundaries, and evidentiary limitations are documented in the case metadata and evidence records.
 
 ## Quick start
 
@@ -36,7 +55,8 @@ Python 3.12 is recommended.
 python -m venv .venv
 # Linux/macOS
 source .venv/bin/activate
-# Windows PowerShell: .venv\Scripts\Activate.ps1
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 
 python scripts/validate_repository.py
@@ -45,69 +65,33 @@ python analysis/scripts/run_analysis.py
 python analysis/scripts/robustness_analysis.py
 ```
 
-The main generated outputs are written to `results/normalized/`, `results/tables/`, and `results/figures/`. Conceptual manuscript diagrams are supplied with the manuscript source; data-driven figures are regenerated by the analysis scripts.
+Generated analytical outputs are written to `results/normalized/`, `results/tables/`, and `results/figures/`.
 
-## Docker reproduction of the analysis pipeline
+## Docker reproduction
 
-A `Dockerfile` is provided for the **normalized analysis environment**. It is deliberately scoped to repository validation, evidence-integrity verification, and regeneration of the cross-case analysis. It does **not** attempt to containerize the ten heterogeneous historical third-party artifacts, whose original hardware, VM, CUDA, JVM, compiler, and package constraints are part of the phenomenon studied.
-
-Build the image from the repository root:
+The included `Dockerfile` reproduces the normalized validation and cross-case analysis environment. It does not containerize the ten original artifacts, whose heterogeneous historical hardware, VM, CUDA, JVM, compiler, and package constraints are part of the phenomenon under study.
 
 ```bash
 docker build -t scientific-software-aging-analysis .
-```
-
-Run the full validation + analysis workflow:
-
-```bash
 docker run --rm scientific-software-aging-analysis
 ```
 
-To persist regenerated outputs on the host, mount the repository into the container:
+To write regenerated outputs into the checked-out repository:
 
 ```bash
-docker run --rm \
-  -v "$PWD:/workspace" \
-  scientific-software-aging-analysis
+docker run --rm -v "$PWD:/workspace" scientific-software-aging-analysis
 ```
 
-The container uses Python 3.12 and installs the dependencies declared in `requirements.txt`. The default command executes, in order, repository validation, SHA-256 evidence verification, the primary cross-case analysis, and the robustness analysis.
+## Evidence integrity and provenance
 
-## Rebuilding the manuscript
-
-From the `manuscript/` directory, with a TeX distribution providing `pdflatex` and `bibtex`:
-
-```bash
-pdflatex main.tex
-bibtex main
-pdflatex main.tex
-pdflatex main.tex
-```
-
-The Elsevier CAS template files needed by this source are included in `manuscript/`.
-
-## Evidence integrity
-
-Each case contains a SHA-256 manifest covering retained files under `raw/`, `outputs/`, `environment/`, and `interventions/`.
-
-Regenerate manifests:
-
-```bash
-python scripts/generate_evidence_hashes.py
-```
-
-Verify them:
+Each case includes a SHA-256 manifest for retained evidence under directories such as `raw/`, `outputs/`, `environment/`, and `interventions/`. Verify these manifests with:
 
 ```bash
 python scripts/verify_evidence_hashes.py
 ```
 
-`UNKNOWN` and `N/A` are preserved explicitly. Missing historical evidence is not converted into a failure, and author-reported values are distinguished from observations made in this study.
+The master claim registry is `evidence/CLAIM_REGISTRY_MASTER.csv`, and the supplementary traceability table links analytical claims to retained evidence. Provenance labels distinguish author-reported material, observations made during this study, and explicitly supported inference. Missing historical evidence is never reconstructed from memory or silently converted into failure.
 
-## Data provenance
+## Citation and archive
 
-The master claim registry is `evidence/CLAIM_REGISTRY_MASTER.csv`. The supplementary traceability table links claims to retained evidence. Raw logs are preserved as text/CSV/JSON where available, and intervention records are stored separately from scientific outcomes.
-
-## Citation
-
-Citation metadata are provided in `CITATION.cff` and `.zenodo.json`. Replace the placeholder archive DOI after the Zenodo deposition is created.
+Citation and deposit metadata are provided in `CITATION.cff` and `.zenodo.json`. The archived release is associated with Zenodo DOI `10.5281/zenodo.22015137`.

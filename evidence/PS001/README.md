@@ -1,11 +1,10 @@
 # PS001 — DLinear / LTSF-Linear
 
-## Current status
-TRACE-INCOMPLETE
+## Final classification
+`A=PASS`, `I/B/E/N/P=UNKNOWN`, `H=SAT`, repair level `N/A`; evidence status `TRACE-INCOMPLETE`.
 
-## Known context
-Historical exploratory work included DLinear/LTSF-Linear, Electricity, FEDformer and MSE/MAE. Exact historical raw logs/values are not retained in the present evidence package.
+## Evidence boundary
+The artifact remains available, but the historical environment, execution trace, and exact MSE/MAE results were not recovered. The downstream states remain evidentially unknown rather than failed. This case records trace decay and demonstrates that artifact availability does not imply historical-result auditability.
 
-## Recovery rule
-Search historical files first. Do not rerun until explicitly approved.
-Copy recovered raw files unchanged.
+## Preservation rule
+Do not reconstruct historical values from memory or substitute a new execution for the missing historical trace. Any subsequently recovered raw evidence must be preserved unchanged and registered separately.

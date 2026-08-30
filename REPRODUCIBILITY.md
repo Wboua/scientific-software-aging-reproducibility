@@ -1,27 +1,46 @@
 # Reproduction workflow
 
-## 1. Validate repository structure
+This workflow reproduces validation, evidence-integrity checks, normalized cross-case results, robustness analyses, and data-driven figures. It does not rebuild the article manuscript and does not recreate the original heterogeneous execution environments of all ten third-party artifacts.
+
+## 1. Create the analysis environment
+
+Python 3.12 is recommended.
+
+```bash
+python -m venv .venv
+# Linux/macOS
+source .venv/bin/activate
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+## 2. Validate repository structure
 
 ```bash
 python scripts/validate_repository.py
 ```
 
-## 2. Verify retained evidence
+## 3. Verify retained evidence
 
 ```bash
 python scripts/verify_evidence_hashes.py
 ```
 
-## 3. Regenerate cross-case analysis
+This verifies the case-level SHA-256 manifests. Evidence should be checked before analysis so that generated classifications remain tied to the retained records.
+
+## 4. Regenerate the cross-case analysis
 
 ```bash
 python analysis/scripts/run_analysis.py
 python analysis/scripts/robustness_analysis.py
 ```
 
-These commands rebuild the master matrix, dimension-specific denominators, recovery summaries, failure-mechanism counts, PS003 statistics, PS008 comparison table, sensitivity analysis, transition analysis, and primary analysis figures.
+These commands rebuild the final LRCM matrix, dimension-specific denominators, repair and recovery summaries, non-exclusive mechanism counts, transition and classification-sensitivity analyses, case-specific comparative tables, and data-driven figures.
 
-## 4. Optional case-specific normalization
+The final matrix represents the strongest supported state after reconstruction. Initial outcome, repair depth, external eligibility, and recovery status remain separate variables. `N/A` and `UNKNOWN` are excluded from the relevant dimension denominator and are never silently converted into failure.
+
+## 5. Optional case-specific normalization
 
 ```bash
 python analysis/scripts/normalize_ps003_jmh.py
@@ -30,46 +49,29 @@ python analysis/scripts/expand_ps003_statistics.py
 python analysis/scripts/build_ps008_presentation_table.py
 ```
 
-Case-specific scripts expect the retained evidence paths in this repository.
+These scripts consume retained case evidence at the paths encoded in the repository. They do not authorize new execution of an original artifact or replacement of missing historical observations.
 
-## 5. Rebuild traceability appendix
+## 6. Rebuild claim traceability
 
 ```bash
 python analysis/scripts/build_claim_traceability_appendix.py
 ```
 
-## 6. Rebuild manuscript
-
-```bash
-cd manuscript
-pdflatex main.tex
-bibtex main
-pdflatex main.tex
-pdflatex main.tex
-```
+The resulting material links analytical claims to provenance categories and retained evidence. Author-reported values must remain distinct from study observations and inference.
 
 ## 7. Reproduce the normalized analysis with Docker
 
-The repository root contains a Dockerfile for the analysis pipeline only. This keeps the analysis environment reproducible without pretending that the ten heterogeneous aged artifacts share a single containerizable execution environment.
+The Docker image is intentionally limited to the auditable analysis pipeline.
 
 ```bash
 docker build -t scientific-software-aging-analysis .
 docker run --rm scientific-software-aging-analysis
 ```
 
-To write regenerated files back into the checked-out repository:
+To persist regenerated outputs:
 
 ```bash
 docker run --rm -v "$PWD:/workspace" scientific-software-aging-analysis
 ```
 
-The default container command runs:
-
-```text
-validate_repository.py
-verify_evidence_hashes.py
-run_analysis.py
-robustness_analysis.py
-```
-
-The manuscript build remains separate because it requires a TeX distribution; the Docker image is intentionally limited to the auditable Python analysis path.
+The default container command performs repository validation, evidence verification, primary cross-case analysis, and robustness analysis. Case-specific historical execution remains governed by the evidence and eligibility boundaries documented under `evidence/PS001`–`evidence/PS010`.

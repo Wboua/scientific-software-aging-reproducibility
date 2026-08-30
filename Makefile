@@ -1,4 +1,4 @@
-.PHONY: validate hashes analysis manuscript all docker-build docker-run
+.PHONY: validate hashes analysis all docker-build docker-run
 
 validate:
 	python scripts/validate_repository.py
@@ -9,9 +9,6 @@ hashes:
 analysis:
 	python analysis/scripts/run_analysis.py
 	python analysis/scripts/robustness_analysis.py
-
-manuscript:
-	cd manuscript && pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
 
 all: validate hashes analysis
 

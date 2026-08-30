@@ -1,11 +1,10 @@
 # PS002 — Hidet
 
-## Current status
-TRACE-INCOMPLETE
+## Final classification
+`A=PASS`, `I/B/E/N/P=N/A`, `H=UNSAT`, `RL0`; evidence status `VERIFIED`.
 
-## Known context
-Artifact studied on a host exposing Intel Iris Xe Graphics; `nvidia-smi` was unavailable. Treat execution as hardware-constrained, not artifact FAIL.
+## Evidence boundary
+The declared target requires an NVIDIA GPU, whereas the retained evaluation context did not satisfy that prerequisite. Downstream capabilities are therefore not applicable in this evaluation and are not classified as software failures. The case contributes to the hardware-constraint mechanism.
 
-## Recovery rule
-Search historical files first. Do not rerun until explicitly approved.
-Copy recovered raw files unchanged.
+## Preservation rule
+Interpret retained requirement records and host observations as eligibility evidence only. A future run on suitable hardware would constitute new evidence and must not overwrite the archived classification basis.
