@@ -94,4 +94,4 @@ The master claim registry is `evidence/CLAIM_REGISTRY_MASTER.csv`, and the suppl
 
 ## Citation and archive
 
-Citation and deposit metadata are provided in `CITATION.cff` and `.zenodo.json`. The archived release is associated with Zenodo DOI `10.5281/zenodo.22015137`.
+Citation and deposit metadata are provided in `CITATION.cff` and `.zenodo.json`. Release `v1.1.0` is archived under Zenodo DOI [`10.5281/zenodo.22181135`](https://doi.org/10.5281/zenodo.22181135).

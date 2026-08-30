@@ -2,6 +2,9 @@ cff-version: 1.2.0
 message: "If you use this replication package, please cite the associated article and this archive."
 title: "Replication package for: What Breaks When Scientific Software Ages?"
 type: dataset
+version: 1.1.0
+date-released: 2026-08-30
+doi: 10.5281/zenodo.22181135
 authors:
   - family-names: BOUARIFI
     given-names: Walid
@@ -13,8 +16,8 @@ authors:
   - family-names: KHIRI
     given-names: Soufiane
     email: "s.khiri@uca.ac.ma"
-repository-code: "https://github.com/REPLACE_WITH_REPOSITORY"
-url: "https://doi.org/REPLACE_WITH_ZENODO_DOI"
+repository-code: "https://github.com/Wboua/scientific-software-aging-reproducibility"
+url: "https://doi.org/10.5281/zenodo.22181135"
 keywords:
   - scientific software
   - computational reproducibility
